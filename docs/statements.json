@@ -1,0 +1,316 @@
+[
+  {
+    "env": "theorem",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/geometry.tex",
+    "start": 12,
+    "end": 20,
+    "labels": [
+      "reader",
+      "gam"
+    ],
+    "caption": "",
+    "refs": [
+      "witness"
+    ],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 3,
+    "number": "Theorem 2.1",
+    "sha256": "075f7f3ae28f28cec11491cbf3594257409cd1a10986c572b9da4570fb3cddd6"
+  },
+  {
+    "env": "proposition",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/geometry.tex",
+    "start": 65,
+    "end": 67,
+    "labels": [
+      "cond"
+    ],
+    "caption": "",
+    "refs": [
+      "gam"
+    ],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 4,
+    "number": "Proposition 2.2",
+    "sha256": "85de1a5820d83780ca0e162f5f186a78eb3796c766fa856a9fd37f90149eba50"
+  },
+  {
+    "env": "proposition",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/geometry.tex",
+    "start": 74,
+    "end": 80,
+    "labels": [
+      "witness"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 4,
+    "number": "Proposition 2.3",
+    "sha256": "465c8e8b5dda25386cc0a4fcda61c7f7f3d10a8b4dd3eeecc15d5b909f88d837"
+  },
+  {
+    "env": "theorem",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/short_parameters.tex",
+    "start": 4,
+    "end": 6,
+    "labels": [
+      "shortprime"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 5,
+    "number": "Theorem 2.4",
+    "sha256": "9ff438837ccd28c7468e3850beca62389417ca46d8a2882410d04756d1a1c8b4"
+  },
+  {
+    "env": "proposition",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/short_parameters.tex",
+    "start": 37,
+    "end": 45,
+    "labels": [
+      "shortprod"
+    ],
+    "caption": "",
+    "refs": [
+      "prodtarget"
+    ],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 6,
+    "number": "Proposition 2.5",
+    "sha256": "095a37d3762632849b324aedb0dbedd804c83d8fe618cf56c86b95eb3c518d0c"
+  },
+  {
+    "env": "corollary",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/short_parameters.tex",
+    "start": 75,
+    "end": 81,
+    "labels": [
+      "smoothproduct"
+    ],
+    "caption": "Agreement on moving progressions",
+    "refs": [
+      "shortprod"
+    ],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 7,
+    "number": "Corollary 2.6",
+    "sha256": "b889931b2331ff05ee4417b42a43d45d92966f413dec5180ca6bb26159c528b0"
+  },
+  {
+    "env": "proposition",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/twists.tex",
+    "start": 31,
+    "end": 46,
+    "labels": [
+      "twist",
+      "correction",
+      "walsh"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 8,
+    "number": "Proposition 3.1",
+    "sha256": "a83f0109c50b3968fb2dcf2a3b6327369728a50cb83db64a5931a28d11be4d57"
+  },
+  {
+    "env": "theorem",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/raw_inversion.tex",
+    "start": 21,
+    "end": 29,
+    "labels": [
+      "rawtheorem",
+      "rawparseval"
+    ],
+    "caption": "Inversion for raw prime parameters",
+    "refs": [
+      "rawparseval"
+    ],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 10,
+    "number": "Theorem 3.2",
+    "sha256": "08b1abb649a5dbdab382a73cce1c2aaeadb4447c3407ff69e53a41711cf20b70"
+  },
+  {
+    "env": "theorem",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/raw_inversion.tex",
+    "start": 87,
+    "end": 96,
+    "labels": [
+      "tests512"
+    ],
+    "caption": "Two tests on 512 prime parameters",
+    "refs": [],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 11,
+    "number": "Theorem 3.3",
+    "sha256": "e0ba163c61b5168af35e259dc7db46871451d62c593a4cc550f477fbcb43421d"
+  },
+  {
+    "env": "theorem",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/inversion.tex",
+    "start": 13,
+    "end": 19,
+    "labels": [
+      "inv"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 12,
+    "number": "Theorem 4.1",
+    "sha256": "19dbad340ec3b17e5bf01e280d5b4247b33faced5357ac837c0f4724df64d4f8"
+  },
+  {
+    "env": "lemma",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/inversion.tex",
+    "start": 38,
+    "end": 52,
+    "labels": [
+      "primeav",
+      "moment",
+      "l2"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 13,
+    "number": "Lemma 4.2",
+    "sha256": "17510986f5fb71de81629071efb66399b426c2b07ecd23661ba3559943ae6bf0"
+  },
+  {
+    "env": "theorem",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/variance.tex",
+    "start": 17,
+    "end": 23,
+    "labels": [
+      "variance"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 15,
+    "number": "Theorem 5.1",
+    "sha256": "054729f14f4402cbb1d3e4a5abc88acd8c10da158289210f59f24e0e98e8702c"
+  },
+  {
+    "env": "theorem",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/stability.tex",
+    "start": 3,
+    "end": 14,
+    "labels": [
+      "stab"
+    ],
+    "caption": "",
+    "refs": [
+      "box"
+    ],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 18,
+    "number": "Theorem 7.1",
+    "sha256": "dc514e01cd6ec8b580bc827347f98405ef58d9ba4021c5f0299b49d319812c05"
+  },
+  {
+    "env": "lemma",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/stability.tex",
+    "start": 25,
+    "end": 43,
+    "labels": [
+      "stab:jensen",
+      "stab:retained",
+      "stab:correction"
+    ],
+    "caption": "Retained frequencies and their means",
+    "refs": [],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 18,
+    "number": "Lemma 7.2",
+    "sha256": "2a7c2010c632f60c8e81155c79894f5e39c4f37828b91bb34fd0e4918b3dc58a"
+  },
+  {
+    "env": "lemma",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/stability.tex",
+    "start": 95,
+    "end": 100,
+    "labels": [
+      "stab:coercivity",
+      "coerc"
+    ],
+    "caption": "Absorption of the interfering components",
+    "refs": [
+      "box"
+    ],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 19,
+    "number": "Lemma 7.3",
+    "sha256": "6da2d0828996040dcf64ba428d2b802d4cd3d9500b1d660a4a4da9abc4f42e2a"
+  },
+  {
+    "env": "lemma",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/stability.tex",
+    "start": 166,
+    "end": 184,
+    "labels": [
+      "stab:counting",
+      "stab:counta",
+      "stab:counta2",
+      "stab:annulus"
+    ],
+    "caption": "Weighted counting",
+    "refs": [],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 21,
+    "number": "Lemma 7.4",
+    "sha256": "aa696c186ebc0b3717c0dbb607aea46a753fb3d59b83eb38691dbd5b1e382e68"
+  },
+  {
+    "env": "theorem",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/minimum.tex",
+    "start": 11,
+    "end": 32,
+    "labels": [
+      "boxmin"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 23,
+    "number": "Theorem 8.1",
+    "sha256": "07303fd8d5d3e6ab706c42fd60a71a6ae3512cfce434812deb7ac60248450aca"
+  },
+  {
+    "env": "corollary",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/minimum.tex",
+    "start": 34,
+    "end": 44,
+    "labels": [
+      "onethird",
+      "minval"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 23,
+    "number": "Corollary 8.2",
+    "sha256": "b0f0365859d502ca85c84310fc1eef128117c3cc25faadbf0c5fa7d85b52aae1"
+  },
+  {
+    "env": "theorem",
+    "source": "Elliptic_Root_Numbers_and_Signed_Variance_sources/marked_law.tex",
+    "start": 11,
+    "end": 22,
+    "labels": [
+      "markedlaw",
+      "tvevery",
+      "tvmean"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+    "page": 26,
+    "number": "Theorem A.1",
+    "sha256": "7baabd57f77950e9de8cac8f60eeb896080a46fd7feb9aa6dbf1e3a1a517249f"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "id": 24578917,
+  "title": "Elliptic root numbers and a signed squarefree variance for a quartic Liouville correlation",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.24578917",
+  "conceptdoi": "10.5281/zenodo.24578916",
+  "publication_date": "2026-11-27",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "Elliptic_Root_Numbers_and_Signed_Variance_sources.zip",
+      "url": "https://zenodo.org/api/records/24578917/files/Elliptic_Root_Numbers_and_Signed_Variance_sources.zip/content",
+      "size": 111071,
+      "checksum": "md5:e2f1596f46e248cc66ded661537bc838",
+      "sha256": "a8486fb24d2f6209f47d70430cda74410ba6570c8ddb1e6d348ec7733434a3d2"
+    },
+    {
+      "filename": "Elliptic_Root_Numbers_and_Signed_Variance.pdf",
+      "url": "https://zenodo.org/api/records/24578917/files/Elliptic_Root_Numbers_and_Signed_Variance.pdf/content",
+      "size": 574363,
+      "checksum": "md5:27f6204a4dc057c1e939d9bbdf0caadf",
+      "sha256": "6000d88bf5caef091d30169c4785083d077f951e5fe717586f270c9ef03d1eb0"
+    }
+  ]
+}
